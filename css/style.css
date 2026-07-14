@@ -1,3 +1,4 @@
+/* agent: hermes | model: gpt-5.5 | date: 2026-07-13 */
 /* ============================================
    citystgeorge.com — St. George Tourism Site
    Design: Warm sandstone + Utah sky + cream
@@ -526,6 +527,75 @@ footer a:hover { color: var(--sandstone-light); }
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* --- Feedback Form --- */
+.feedback-form {
+  max-width: 600px;
+  margin: 30px 0 0;
+  background: var(--bg-white);
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--cream-dark);
+}
+
+.feedback-form label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0 6px;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+}
+
+.feedback-form label:first-of-type {
+  margin-top: 0;
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"],
+.feedback-form select,
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--cream-dark);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background: var(--cream);
+  color: var(--text-dark);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.feedback-form input:focus,
+.feedback-form select:focus,
+.feedback-form textarea:focus {
+  outline: none;
+  border-color: var(--utah-sky);
+  box-shadow: 0 0 0 3px rgba(26, 82, 118, 0.12);
+  background: var(--bg-white);
+}
+
+.feedback-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.feedback-form .btn {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.feedback-form .form-note {
+  font-size: 0.82rem;
+  color: #888;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.feedback-form small {
+  font-weight: 400;
+  color: #888;
 }
 
 /* Two-column layout */
